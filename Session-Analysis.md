@@ -19,7 +19,7 @@ The dashboard allows users to:
 
 [View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
 
-![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)
+![Session Analysis Dashboard](screenshots/session-analysis-dashboard.png)
 
 ## 📌 Data Preparation
 
