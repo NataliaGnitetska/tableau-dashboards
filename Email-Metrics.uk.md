@@ -1,7 +1,6 @@
 # Email Metrics Dashboard
 
-**Tableau Desktop • Tableau Public • SQL • Google BigQuery**  
-**Data Preparation • Data Visualization • Calculated Fields • Rank Calculations • Interactive Filters**
+**Tableau Desktop • Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Calculated Fields • Rank Calculations • Interactive Filters**
 
 [Українська](Email-Metrics.uk.md) | [English](Email-Metrics.md)
 
