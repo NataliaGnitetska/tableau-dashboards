@@ -23,7 +23,7 @@
 
 Аналіз продажів, доходу, кількості замовлень, товарних категорій, країн і типів пристроїв.
 
-[![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
+![Sales Dashboard](scrinshots/sales-dashboard.png)
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
 - [Докладний опис проєкту](Sales-Dashboard.md)
