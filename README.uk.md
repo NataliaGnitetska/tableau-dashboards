@@ -15,7 +15,7 @@
 Аналіз вебсесій, характеристик користувацького трафіку та динаміки відвідувань сайту.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
-- [Докладний опис проєкту](Session-Analysis.md)
+- [Докладний опис проєкту](Session-Analysis.uk.md)
 
   [![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.md)
 
@@ -24,7 +24,7 @@
 Аналіз продажів, доходу, кількості замовлень, товарних категорій, країн і типів пристроїв.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
-- [Докладний опис проєкту](Sales-Dashboard.md)
+- [Докладний опис проєкту](Sales-Dashboard.uk.md)
 
   [![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
 
@@ -33,7 +33,7 @@
 Аналіз ефективності email-розсилок за показниками Open Rate, Click Rate та CTOR, дослідження часової динаміки та порівняння результатів за країнами.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
-- [Докладний опис проєкту](Email-Metrics.md)
+- [Докладний опис проєкту](Email-Metrics.uk.md)
 
 [![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.md)
 
