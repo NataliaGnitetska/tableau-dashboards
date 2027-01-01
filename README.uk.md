@@ -1,6 +1,6 @@
-# Tableau Dashboards Portfolio
+# Tableau Dashboards 
 
-**SQL • Google BigQuery • Tableau Public • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
+**Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
 
  [Українська](README.uk.md)|[English](README.md) 
 
@@ -37,8 +37,4 @@
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 - [Докладний опис проєкту](Email-Metrics.md)
 
-## 📌 Інструменти
 
-- **SQL**
-- **Google BigQuery**
-- **Tableau Public**
