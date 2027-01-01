@@ -21,7 +21,7 @@ The dashboard allows users to:
 
 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 
-![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)
+![Email Metrics Dashboard](screenshots/email-metrics-dashboard.png)
 
 ## 📌 Data Preparation
 
