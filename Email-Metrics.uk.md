@@ -21,7 +21,7 @@
 
 [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 
-![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)
+![Email Metrics Dashboard](screenshots/email-metrics-dashboard.png)
 
 ## 📌 Підготовка даних
 
