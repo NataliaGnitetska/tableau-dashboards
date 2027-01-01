@@ -2,7 +2,7 @@
 
 **Tableau Desktop • Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
 
- [Українська](README.uk.md)|[English](README.md) 
+ [Українська](README.uk.md) | [English](README.md) 
 
 ## 📌 Про проєкт
 
