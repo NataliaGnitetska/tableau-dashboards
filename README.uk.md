@@ -15,7 +15,7 @@
 Аналіз вебсесій, характеристик користувацького трафіку та динаміки відвідувань сайту.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
-- [Докладний опис проєкту](Session-Analysis.uk.md)
+- [Детальніше про побудову дашборду](Session-Analysis.uk.md)
 
   [![Session Analysis Dashboard](screenshots/session-analysis-dashboard.png)](Session-Analysis.uk.md)
 
