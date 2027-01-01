@@ -2,7 +2,7 @@
 
 **Tableau Desktop • Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
 
-[Українська](README.uk.md) | [English](README.md)
+ [English](README.md) | [Українська](README.uk.md) 
 
 ## 📌 About the Project
 
@@ -14,27 +14,23 @@ This repository brings together three interactive dashboards created in Tableau 
 
 Analysis of web sessions, traffic characteristics, and website visit trends.
 
-[![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.md)
-
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
 - [Detailed project description](Session-Analysis.md)
-
+  
+[![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.md)
 ### 2. Sales Dashboard
 
 Analysis of sales, revenue, order volume, product categories, countries, and device types.
-
-[![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
-
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
 - [Detailed project description](Sales-Dashboard.md)
+  
+[![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
 
 ### 3. Email Metrics Dashboard
 
 Analysis of email campaign performance using Open Rate, Click Rate, and CTOR metrics, including trend analysis over time and comparisons across countries.
 
-[![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.md)
-
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 - [Detailed project description](Email-Metrics.md)
-
-
+  
+[![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.md)
