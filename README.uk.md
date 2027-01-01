@@ -24,7 +24,7 @@
 Аналіз продажів, доходу, кількості замовлень, товарних категорій, країн і типів пристроїв.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
-- [Докладний опис проєкту](Sales-Dashboard.uk.md)
+- [Детальніше про побудову дашборду](Sales-Dashboard.uk.md)
 
   [![Sales Dashboard](screenshots/sales-dashboard.png)](Sales-Dashboard.uk.md)
 
@@ -33,7 +33,7 @@
 Аналіз ефективності email-розсилок за показниками Open Rate, Click Rate та CTOR, дослідження часової динаміки та порівняння результатів за країнами.
 
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
-- [Докладний опис проєкту](Email-Metrics.uk.md)
+- [Детальніше про побудову дашборду](Email-Metrics.uk.md)
 
 [![Email Metrics Dashboard](screenshots/email-metrics-dashboard.png)](Email-Metrics.uk.md)
 
