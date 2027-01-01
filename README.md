@@ -17,14 +17,14 @@ Analysis of web sessions, traffic characteristics, and website visit trends.
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
 - [Detailed project description](Session-Analysis.md)
   
-[![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.md)
+[![Session Analysis Dashboard](screenshots/session-analysis-dashboard.png)](Session-Analysis.md)
 ### 2. Sales Dashboard
 
 Analysis of sales, revenue, order volume, product categories, countries, and device types.
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
 - [Detailed project description](Sales-Dashboard.md)
   
-[![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
+[![Sales Dashboard](screenshots/sales-dashboard.png)](Sales-Dashboard.md)
 
 ### 3. Email Metrics Dashboard
 
@@ -33,4 +33,4 @@ Analysis of email campaign performance using Open Rate, Click Rate, and CTOR met
 - [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 - [Detailed project description](Email-Metrics.md)
   
-[![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.md)
+[![Email Metrics Dashboard](screenshots/email-metrics-dashboard.png)](Email-Metrics.md)
