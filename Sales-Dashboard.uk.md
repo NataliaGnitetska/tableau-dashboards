@@ -20,7 +20,7 @@
 
 [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
 
-![Sales Dashboard](scrinshots/sales-dashboard.png)
+![Sales Dashboard](screenshots/sales-dashboard.png)
 
 ## 📌 Підготовка даних
 
