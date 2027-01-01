@@ -17,7 +17,7 @@
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/SessionAnalysis_17930819020550/SessionAnalysis)
 - [Докладний опис проєкту](Session-Analysis.uk.md)
 
-  [![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.md)
+  [![Session Analysis Dashboard](scrinshots/session-analysis-dashboard.png)](Session-Analysis.uk.md)
 
 ### 2. Sales Dashboard
 
@@ -26,7 +26,7 @@
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/Sales_17931069083640/Dashboard1)
 - [Докладний опис проєкту](Sales-Dashboard.uk.md)
 
-  [![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.md)
+  [![Sales Dashboard](scrinshots/sales-dashboard.png)](Sales-Dashboard.uk.md)
 
 ### 3. Email Metrics Dashboard
 
@@ -35,5 +35,5 @@
 - [Переглянути інтерактивний дашборд у Tableau Public](https://public.tableau.com/app/profile/.73867364/viz/EmailMetrics_17932724043460/EmailMetrics)
 - [Докладний опис проєкту](Email-Metrics.uk.md)
 
-[![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.md)
+[![Email Metrics Dashboard](scrinshots/email-metrics-dashboard.png)](Email-Metrics.uk.md)
 
