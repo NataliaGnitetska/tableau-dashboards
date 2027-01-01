@@ -1,6 +1,6 @@
 # Tableau Dashboards 
 
-**Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
+**Tableau Desktop • Tableau Public • SQL • Google BigQuery • Data Preparation • Data Visualization • Dashboard Development • Calculated Fields • LOD Expressions • Rank Calculations • Interactive Filters**
 
  [Українська](README.uk.md)|[English](README.md) 
 
